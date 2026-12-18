@@ -1,0 +1,37 @@
+# Local Python and JS environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+node_modules/
+.npm/
+coverage/
+dist/
+
+# Machine-specific settings and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local datasets, exports and handoff archives
+*.csv
+!public/sample.csv
+*.pdf
+*.zip
+*.sqlite3
+preview.png
+uploads/
+exports/
+
+# Legacy deployment files
+/Dockerfile
+/.dockerignore

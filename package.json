@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"build":"esbuild main.js --bundle --minify --outfile=public/app.js"},"dependencies":{"@angular/core":"20.3.0","@angular/compiler":"20.3.0","@angular/platform-browser":"20.3.0","@angular/common":"20.3.0","rxjs":"7.8.2","zone.js":"0.15.1","three":"0.180.0","esbuild":"0.25.10"}}

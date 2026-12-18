@@ -1,0 +1,4 @@
+* text=auto
+*.cmd text eol=crlf
+*.joblib binary
+public/app.js -text -diff linguist-generated=true
